@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliana's Corner — Wear It. Love It. Order It.</title>
+  <meta name="description" content="Eliana's Corner — trendy, high-quality and affordable fashion. Dresses, tops, shoes, bags and accessories. Order in Ghana or internationally." />
+  <meta name="theme-color" content="#8b1a4a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===== Icon sprite ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.86 9.86 0 0 0 12.04 2Zm5.8 14.07c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.35.7-2.01.96-2.28.24-.27.53-.33.71-.33l.51.01c.16.01.38-.06.6.46.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7.9c-.1-1.6-.4-3-1.6-4.2-1.2-1.2-2.6-1.5-4.2-1.6-1.6-.1-6.6-.1-8.2 0-1.6.1-3 .4-4.2 1.6C2.5 4.9 2.2 6.3 2.1 7.9c-.1 1.6-.1 6.6 0 8.2.1 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6 1.6.1 6.6.1 8.2 0 1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.6.1-6.6 0-8.2Zm-2.1 10a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.9-1.9c1.3-.5 4.4-.4 5.9-.4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9Z"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.6a2.9 2.9 0 1 1-2-2.7V9.4a6.3 6.3 0 1 0 5.4 6.2V8.7a8.2 8.2 0 0 0 4.8 1.5V6.8l-1-.1Z"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12c0 1.6.2 3.2.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.3-1.6.5-3.2.5-4.8s-.2-3.2-.5-4.8ZM9.8 15V9l5.8 3-5.8 3Z"/></symbol>
+  <symbol id="i-snapchat" viewBox="0 0 24 24"><path fill="currentColor" d="M12.2 2c2.3 0 4.3 1.3 5.2 3.4.4.9.3 2.4.2 3.6v.4c.1.1.3.1.6.1.4 0 .8-.2 1.1-.2.5 0 .9.3.9.7 0 .5-.6.8-1.5 1.1-.5.2-1.2.4-1.3.8-.1.2 0 .4.1.7.6 1.4 2 3.1 3.6 3.4.2 0 .4.2.4.4 0 .1 0 .2-.1.3-.4.9-2.1 1.2-2.6 1.3-.1.2-.1.6-.3.9-.1.2-.3.3-.6.3-.4 0-.9-.2-1.7-.2-.4 0-.8 0-1.1.1-.8.2-1.4 1.6-3.4 1.6h-.1c-2 0-2.7-1.4-3.5-1.6-.4-.1-.8-.1-1.1-.1-.8 0-1.3.2-1.7.2-.3 0-.5-.1-.6-.4-.1-.3-.2-.6-.3-.9-.5-.1-2.2-.4-2.6-1.3l-.1-.3c0-.2.2-.4.4-.4 1.6-.3 3-2 3.6-3.4.1-.3.2-.5.1-.7-.1-.4-.8-.6-1.3-.8-.3-.1-1.5-.5-1.5-1.1 0-.4.5-.7.9-.7.3 0 .7.2 1.1.2.3 0 .5 0 .6-.1V9c-.1-1.2-.2-2.7.2-3.6C7.9 3.3 9.9 2 12.2 2Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 7h14l-1 13H6L5 7Zm4 0V6a3 3 0 0 1 6 0v1"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 20s-7.5-4.6-9.2-9.4C1.7 7.4 3.9 4 7.3 4c2 0 3.6 1.1 4.7 2.7C13.1 5.1 14.7 4 16.7 4c3.4 0 5.6 3.4 4.5 6.6C19.5 15.4 12 20 12 20Z"/></symbol>
+  <symbol id="i-heart-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M12 20s-7.5-4.6-9.2-9.4C1.7 7.4 3.9 4 7.3 4c2 0 3.6 1.1 4.7 2.7C13.1 5.1 14.7 4 16.7 4c3.4 0 5.6 3.4 4.5 6.6C19.5 15.4 12 20 12 20Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Zm5.5-2 5 5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 5h18v14H3V5Zm0 0 9 7 9-7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M2 6h12v10H2V6Zm12 4h4l3 3v3h-7v-6ZM6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Zm-3.5 9 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5a1 1 0 0 1-1-1v-4Zm16 0h-3v5h2a1 1 0 0 0 1-1v-4Zm-3 5c0 1-1.5 2-4 2"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="m3 16 13-13 5 5L8 21l-5-5Zm4-1 2 2m1-5 2 2m1-5 2 2"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0Z"/></symbol>
+  <symbol id="i-hanger" viewBox="0 0 64 64"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M26 12a6 6 0 1 1 6 6v5M32 23 6 40h52L32 23"/></symbol>
+</svg>
+
+<!-- ===== Announcement bar ===== -->
+<div class="announce">
+  <div class="announce__track">
+    <span><svg class="ico"><use href="#i-sparkle"/></svg> Free delivery in Accra &amp; Tema on orders over GH₵1,000</span>
+    <span><svg class="ico"><use href="#i-globe"/></svg> We ship worldwide — Fashion Without Borders</span>
+    <span><svg class="ico"><use href="#i-whatsapp"/></svg> Order easily on WhatsApp</span>
+  </div>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="header" id="top">
+  <div class="header__inner container">
+    <button class="icon-btn header__burger" id="menuBtn" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
+
+    <nav class="nav nav--left" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#shipping">Shipping</a>
+    </nav>
+
+    <a href="#top" class="logo" aria-label="Eliana's Corner home">
+      <span class="logo__script">Eliana's Corner</span>
+      <svg class="logo__hanger"><use href="#i-hanger"/></svg>
+    </a>
+
+    <div class="header__right">
+    <nav class="nav nav--right" aria-label="Secondary">
+      <a href="#size-guide">Size Guide</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header__actions">
+      <label class="currency" title="Currency">
+        <span class="sr-only">Currency</span>
+        <select id="currencySelect"></select>
+      </label>
+      <button class="icon-btn" id="searchBtn" aria-label="Search"><svg><use href="#i-search"/></svg></button>
+      <button class="icon-btn" id="wishBtn" aria-label="Wishlist"><svg><use href="#i-heart"/></svg><span class="count" id="wishCount">0</span></button>
+      <button class="icon-btn" id="cartBtn" aria-label="Shopping bag"><svg><use href="#i-bag"/></svg><span class="count" id="cartCount">0</span></button>
+    </div>
+    </div>
+  </div>
+
+  <!-- mobile nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#shop">Shop All</a>
+    <a href="#categories">Categories</a>
+    <a href="#shipping">Shipping &amp; Delivery</a>
+    <a href="#how">How to Order</a>
+    <a href="#size-guide">Size Guide</a>
+    <a href="#contact">Contact Us</a>
+  </div>
+
+  <!-- search bar -->
+  <div class="searchbar" id="searchbar">
+    <div class="container searchbar__inner">
+      <svg class="ico"><use href="#i-search"/></svg>
+      <input type="search" id="searchInput" placeholder="Search dresses, heels, bags…" autocomplete="off" />
+      <button class="icon-btn" id="searchClose" aria-label="Close search"><svg><use href="#i-close"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero__sparkles" aria-hidden="true">
+      <svg style="--x:8%;--y:18%;--s:22px"><use href="#i-sparkle"/></svg>
+      <svg style="--x:46%;--y:10%;--s:14px"><use href="#i-sparkle"/></svg>
+      <svg style="--x:90%;--y:22%;--s:26px"><use href="#i-sparkle"/></svg>
+      <svg style="--x:52%;--y:82%;--s:18px"><use href="#i-sparkle"/></svg>
+      <svg style="--x:4%;--y:78%;--s:12px"><use href="#i-sparkle"/></svg>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">New season • Trendy • Affordable</p>
+        <h1 class="hero__title">Eliana's<br/>Corner</h1>
+        <p class="hero__tag">Wear It. Love It. Order It.</p>
+        <p class="hero__lead">Your one-stop online fashion store for trendy, high-quality and affordable fashion — dresses, tops, shoes, bags &amp; accessories. Order locally in Ghana or from anywhere in the world.</p>
+        <div class="hero__cta">
+          <a href="#shop" class="btn btn--primary"><svg class="ico"><use href="#i-bag"/></svg> Shop Now</a>
+          <a href="#" class="btn btn--whatsapp" data-wa="Hello Eliana's Corner! I'd like to place an order."><svg class="ico"><use href="#i-whatsapp"/></svg> Order on WhatsApp</a>
+        </div>
+        <div class="hero__chips">
+          <span><svg class="ico"><use href="#i-shield"/></svg> Secure payments</span>
+          <span><svg class="ico"><use href="#i-truck"/></svg> Local &amp; international</span>
+          <span><svg class="ico"><use href="#i-star"/></svg> Trusted &amp; reliable</span>
+        </div>
+      </div>
+      <div class="hero__media">
+        <div class="hero__photo" role="img" aria-label="Smiling model in a wine ruffle dress holding shopping bags"></div>
+        <div class="hero__badge">
+          <span class="script">Fashion</span>
+          <strong>Without Borders</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Perks ===== -->
+  <section class="perks">
+    <div class="container perks__grid">
+      <div class="perk"><span class="perk__ico"><svg><use href="#i-sparkle"/></svg></span><div><strong>Trendy Fashion</strong><small>New drops every week</small></div></div>
+      <div class="perk"><span class="perk__ico"><svg><use href="#i-shield"/></svg></span><div><strong>Secure Payments</strong><small>MoMo, card, PayPal, bank</small></div></div>
+      <div class="perk"><span class="perk__ico"><svg><use href="#i-globe"/></svg></span><div><strong>Worldwide Delivery</strong><small>Ghana &amp; international</small></div></div>
+      <div class="perk"><span class="perk__ico"><svg><use href="#i-headset"/></svg></span><div><strong>Excellent Support</strong><small>Chat with us anytime</small></div></div>
+    </div>
+  </section>
+
+  <!-- ===== Categories ===== -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title-script"><svg class="ico"><use href="#i-sparkle"/></svg> Shop by Category <svg class="ico"><use href="#i-sparkle"/></svg></h2>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Shop ===== -->
+  <section class="section section--tint" id="shop">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title-script"><svg class="ico"><use href="#i-sparkle"/></svg> New Arrivals <svg class="ico"><use href="#i-sparkle"/></svg></h2>
+        <p class="section__sub">Tap any item to choose your size &amp; colour, then add it to your bag.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="filterChips"></div>
+        <div class="toolbar__right">
+          <div class="field-inline">
+            <svg class="ico"><use href="#i-search"/></svg>
+            <input type="search" id="shopSearch" placeholder="Search products" />
+          </div>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="new">Newest</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="sale">On Sale</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty" id="emptyState" hidden>No items match your search. Try another word, or <a href="#" data-wa="Hi! I'm looking for an item I can't find on the website.">ask us on WhatsApp</a> — we can source it for you.</p>
+    </div>
+  </section>
+
+  <!-- ===== Promo banner ===== -->
+  <section class="promo">
+    <div class="container promo__inner">
+      <div class="promo__left">
+        <span class="script">Y2K</span><span class="script">Vibes Only</span>
+      </div>
+      <div class="promo__mid">
+        <p>Can't find your size or style? Send us a picture — we'll find it for you.</p>
+      </div>
+      <a href="#" class="btn btn--light" data-wa="Hi Eliana's Corner! I have a special request — can you help me find this item?"><svg class="ico"><use href="#i-whatsapp"/></svg> Send a Request</a>
+    </div>
+  </section>
+
+  <!-- ===== Shipping ===== -->
+  <section class="section" id="shipping">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title-script">Shop Anywhere, Anytime!</h2>
+        <p class="section__sub">Order locally in Ghana 🇬🇭 or internationally 🌍 — Fashion Without Borders.</p>
+      </div>
+      <div class="ship-grid">
+        <div class="ship-card">
+          <div class="ship-card__head"><svg class="ico"><use href="#i-truck"/></svg><h3>Local Delivery — Ghana</h3></div>
+          <ul class="ship-list" id="shipLocal"></ul>
+          <p class="note">Same-day delivery available in Accra for orders confirmed before 12pm. Pickup available on request.</p>
+        </div>
+        <div class="ship-card">
+          <div class="ship-card__head"><svg class="ico"><use href="#i-globe"/></svg><h3>International Shipping</h3></div>
+          <ul class="ship-list" id="shipIntl"></ul>
+          <p class="note">International fees are estimates and depend on weight. We confirm the final cost on WhatsApp before you pay. Customs duties (if any) are paid by the customer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How to order ===== -->
+  <section class="section section--tint" id="how">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title-script">How to Order</h2>
+        <p class="section__sub">Simple, safe and fast — in 4 easy steps.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="steps__n">1</span><strong>Pick your items</strong><p>Browse, choose your size &amp; colour and add to your bag.</p></li>
+        <li><span class="steps__n">2</span><strong>Checkout</strong><p>Enter your delivery details — Ghana or international.</p></li>
+        <li><span class="steps__n">3</span><strong>Send on WhatsApp</strong><p>Your order is sent straight to us on WhatsApp. We confirm availability &amp; total.</p></li>
+        <li><span class="steps__n">4</span><strong>Pay &amp; receive</strong><p>Pay with MoMo, bank, card or PayPal. We ship and send you tracking.</p></li>
+      </ol>
+      <div class="pay-row" id="payRow"></div>
+    </div>
+  </section>
+
+  <!-- ===== Size guide ===== -->
+  <section class="section" id="size-guide">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title-script">Size Guide</h2>
+        <p class="section__sub">Measurements in inches. Between sizes? Size up, or message us for help.</p>
+      </div>
+      <div class="size-wrap">
+        <div class="table-scroll">
+          <table class="size-table">
+            <caption>Clothing</caption>
+            <thead><tr><th>Size</th><th>UK</th><th>US</th><th>Bust</th><th>Waist</th><th>Hips</th></tr></thead>
+            <tbody>
+              <tr><td>XS</td><td>6</td><td>2</td><td>31–32</td><td>24–25</td><td>34–35</td></tr>
+              <tr><td>S</td><td>8</td><td>4</td><td>33–34</td><td>26–27</td><td>36–37</td></tr>
+              <tr><td>M</td><td>10–12</td><td>6–8</td><td>35–37</td><td>28–30</td><td>38–40</td></tr>
+              <tr><td>L</td><td>14</td><td>10</td><td>38–40</td><td>31–33</td><td>41–43</td></tr>
+              <tr><td>XL</td><td>16</td><td>12</td><td>41–43</td><td>34–36</td><td>44–46</td></tr>
+              <tr><td>XXL</td><td>18</td><td>14</td><td>44–46</td><td>37–39</td><td>47–49</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table class="size-table">
+            <caption>Shoes</caption>
+            <thead><tr><th>EU</th><th>UK</th><th>US</th><th>Foot (cm)</th></tr></thead>
+            <tbody>
+              <tr><td>36</td><td>3</td><td>5.5</td><td>23</td></tr>
+              <tr><td>37</td><td>4</td><td>6.5</td><td>23.7</td></tr>
+              <tr><td>38</td><td>5</td><td>7.5</td><td>24.4</td></tr>
+              <tr><td>39</td><td>6</td><td>8.5</td><td>25</td></tr>
+              <tr><td>40</td><td>6.5</td><td>9</td><td>25.7</td></tr>
+              <tr><td>41</td><td>7.5</td><td>10</td><td>26.4</td></tr>
+              <tr><td>42</td><td>8</td><td>10.5</td><td>27</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Reviews ===== -->
+  <section class="section section--tint" id="reviews">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title-script">Love Notes</h2>
+        <p class="section__sub">What our customers say</p>
+      </div>
+      <div class="reviews">
+        <figure class="review"><div class="stars">★★★★★</div><blockquote>“The ruffle dress fit perfectly and arrived in Kumasi in 2 days. I got so many compliments!”</blockquote><figcaption>— Akosua, Kumasi 🇬🇭</figcaption></figure>
+        <figure class="review"><div class="stars">★★★★★</div><blockquote>“Ordered from London and it came well packaged with tracking. Quality is amazing for the price.”</blockquote><figcaption>— Nana, London 🇬🇧</figcaption></figure>
+        <figure class="review"><div class="stars">★★★★★</div><blockquote>“Ordering on WhatsApp was so easy. They helped me pick my size. Will definitely buy again.”</blockquote><figcaption>— Efua, Accra 🇬🇭</figcaption></figure>
+        <figure class="review"><div class="stars">★★★★★</div><blockquote>“My heels and bag arrived in Houston within a week. Eliana's Corner is my go-to now!”</blockquote><figcaption>— Abena, Texas 🇺🇸</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Join list ===== -->
+  <section class="join">
+    <div class="container join__inner">
+      <div>
+        <h2 class="script">Join the Corner List</h2>
+        <p>Be the first to know about new drops, restocks &amp; exclusive deals on our WhatsApp broadcast.</p>
+      </div>
+      <form class="join__form" id="joinForm">
+        <input type="text" id="joinName" placeholder="Your first name" required />
+        <button class="btn btn--whatsapp" type="submit"><svg class="ico"><use href="#i-whatsapp"/></svg> Join</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title-script">Get in Touch</h2>
+        <p class="section__sub">We're here to help — chat, call, email or follow us.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card contact-card--wa" href="#" data-wa="Hello Eliana's Corner! 👋">
+          <svg><use href="#i-whatsapp"/></svg>
+          <strong>WhatsApp</strong>
+          <span class="js-phone"></span>
+          <small>Fastest reply — tap to chat</small>
+        </a>
+        <a class="contact-card js-tel" href="#">
+          <svg><use href="#i-phone"/></svg>
+          <strong>Call Us</strong>
+          <span class="js-phone"></span>
+          <small>Mon–Sat, 8am – 8pm GMT</small>
+        </a>
+        <a class="contact-card js-mail" href="#">
+          <svg><use href="#i-mail"/></svg>
+          <strong>Email</strong>
+          <span class="js-email"></span>
+          <small>We reply within 24 hours</small>
+        </a>
+        <div class="contact-card">
+          <svg><use href="#i-pin"/></svg>
+          <strong>Location</strong>
+          <span class="js-location"></span>
+          <small>Delivering across Ghana &amp; worldwide</small>
+        </div>
+      </div>
+
+      <div class="socials-big">
+        <p>Follow <strong>@ElianasCorner</strong> for styling videos, new drops &amp; giveaways</p>
+        <div class="socials" data-socials></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="footer__logo script">Eliana's Corner</div>
+      <p class="footer__tag">Wear It. Love It. Order It.</p>
+      <p>Trendy, high-quality and affordable fashion — delivered across Ghana and around the world.</p>
+      <div class="socials socials--light" data-socials></div>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul id="footerCats"></ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#how">How to Order</a></li>
+        <li><a href="#shipping">Shipping &amp; Delivery</a></li>
+        <li><a href="#size-guide">Size Guide</a></li>
+        <li><a href="#" id="returnsLink">Returns &amp; Exchanges</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer__contact">
+        <li><svg class="ico"><use href="#i-whatsapp"/></svg> <a href="#" data-wa="Hello Eliana's Corner!" class="js-phone"></a></li>
+        <li><svg class="ico"><use href="#i-mail"/></svg> <a href="#" class="js-mail js-email"></a></li>
+        <li><svg class="ico"><use href="#i-pin"/></svg> <span class="js-location"></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <span>© <span id="year"></span> Eliana's Corner. All rights reserved.</span>
+    <span>Step into Style with Eliana's Corner ♥</span>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="#" class="wa-float" data-wa="Hello Eliana's Corner! I have a question." aria-label="Chat with us on WhatsApp">
+  <svg><use href="#i-whatsapp"/></svg>
+  <span>Chat with us</span>
+</a>
+
+<!-- ===== Overlay ===== -->
+<div class="overlay" id="overlay" hidden></div>
+
+<!-- ===== Cart drawer ===== -->
+<aside class="drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+  <div class="drawer__head">
+    <h3>Your Bag <span id="cartHeadCount"></span></h3>
+    <button class="icon-btn" data-close aria-label="Close"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="drawer__body" id="cartItems"></div>
+  <div class="drawer__foot" id="cartFoot">
+    <div class="row"><span>Subtotal</span><strong id="cartSubtotal"></strong></div>
+    <p class="muted small">Delivery calculated at checkout.</p>
+    <button class="btn btn--primary btn--block" id="checkoutBtn">Checkout</button>
+    <button class="btn btn--ghost btn--block" data-close>Continue Shopping</button>
+  </div>
+</aside>
+
+<!-- ===== Wishlist drawer ===== -->
+<aside class="drawer" id="wishDrawer" aria-label="Wishlist" aria-hidden="true">
+  <div class="drawer__head">
+    <h3>Wishlist</h3>
+    <button class="icon-btn" data-close aria-label="Close"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="drawer__body" id="wishItems"></div>
+</aside>
+
+<!-- ===== Product modal ===== -->
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal__box modal__box--wide">
+    <button class="icon-btn modal__close" data-close aria-label="Close"><svg><use href="#i-close"/></svg></button>
+    <div class="pd" id="pdContent"></div>
+  </div>
+</div>
+
+<!-- ===== Checkout modal ===== -->
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal__box">
+    <button class="icon-btn modal__close" data-close aria-label="Close"><svg><use href="#i-close"/></svg></button>
+    <h3 class="modal__title">Checkout</h3>
+    <form id="checkoutForm" class="form" novalidate>
+      <div class="seg" role="radiogroup" aria-label="Delivery type">
+        <label><input type="radio" name="scope" value="Ghana" checked /><span>🇬🇭 Ghana (Local)</span></label>
+        <label><input type="radio" name="scope" value="International" /><span>🌍 International</span></label>
+      </div>
+
+      <div class="form__grid">
+        <label>Full name*<input name="name" required autocomplete="name" /></label>
+        <label>WhatsApp / Phone*<input name="phone" type="tel" required autocomplete="tel" placeholder="+233…" /></label>
+        <label class="span2">Email (optional)<input name="email" type="email" autocomplete="email" /></label>
+        <label>Delivery zone*<select name="zone" id="zoneSelect" required></select></label>
+        <label id="countryField" hidden>Country*<input name="country" autocomplete="country-name" /></label>
+        <label id="regionField">City / Town*<input name="city" required autocomplete="address-level2" /></label>
+        <label class="span2">Address / Landmark / Digital address*<textarea name="address" rows="2" required autocomplete="street-address"></textarea></label>
+        <label class="span2">Payment method*<select name="payment" id="paymentSelect" required></select></label>
+        <label class="span2">Notes (optional)<textarea name="notes" rows="2" placeholder="Delivery time, gift wrap, special requests…"></textarea></label>
+      </div>
+
+      <div class="summary" id="checkoutSummary"></div>
+
+      <button type="submit" class="btn btn--whatsapp btn--block btn--lg"><svg class="ico"><use href="#i-whatsapp"/></svg> Send Order on WhatsApp</button>
+      <button type="button" class="btn btn--ghost btn--block" id="emailOrderBtn"><svg class="ico"><use href="#i-mail"/></svg> Or send order by email</button>
+      <p class="muted small center">No payment is taken on this site. We'll confirm stock, delivery cost and payment details with you on WhatsApp.</p>
+    </form>
+  </div>
+</div>
+
+<!-- ===== Info modal (returns) ===== -->
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal__box">
+    <button class="icon-btn modal__close" data-close aria-label="Close"><svg><use href="#i-close"/></svg></button>
+    <h3 class="modal__title">Returns &amp; Exchanges</h3>
+    <ul class="bullets">
+      <li>Exchanges are accepted within <strong>3 days</strong> of delivery in Ghana and <strong>7 days</strong> internationally.</li>
+      <li>Items must be unworn, unwashed and have tags attached.</li>
+      <li>Sale items, earrings and underwear are final sale.</li>
+      <li>Customer covers delivery cost for size exchanges.</li>
+      <li>Received a wrong or damaged item? Message us within 24 hours with photos and we'll fix it free.</li>
+    </ul>
+    <a href="#" class="btn btn--whatsapp btn--block" data-wa="Hi! I'd like to request an exchange for my order."><svg class="ico"><use href="#i-whatsapp"/></svg> Request an exchange</a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
