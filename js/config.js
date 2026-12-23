@@ -24,6 +24,8 @@ const STORE = {
   },
 
   // All product prices are entered in Ghana Cedis (GHS).
+  base: "GHS",
+
   // Rates below convert GHS into other currencies for display.
   // Update them from time to time.
   currencies: {

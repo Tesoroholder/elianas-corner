@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eliana's Corner — Wear It. Love It. Order It.</title>
-  <meta name="description" content="Eliana's Corner — trendy, high-quality and affordable fashion. Dresses, tops, shoes, bags and accessories. Order in Ghana or internationally." />
+  <meta name="description" content="Eliana's Corner — trendy, high-quality and affordable teen fashion. Hoodies, tees, jeans, dresses, sneakers and bags for teen girls and guys. Order in Ghana or internationally." />
   <meta name="theme-color" content="#8b1a4a" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -43,7 +43,7 @@
 <!-- ===== Announcement bar ===== -->
 <div class="announce">
   <div class="announce__track">
-    <span><svg class="ico"><use href="#i-sparkle"/></svg> Free delivery in Accra &amp; Tema on orders over GH₵1,000</span>
+    <span><svg class="ico"><use href="#i-sparkle"/></svg> <span class="js-free"></span></span>
     <span><svg class="ico"><use href="#i-globe"/></svg> We ship worldwide — Fashion Without Borders</span>
     <span><svg class="ico"><use href="#i-whatsapp"/></svg> Order easily on WhatsApp</span>
   </div>
@@ -52,13 +52,14 @@
 <!-- ===== Header ===== -->
 <header class="header" id="top">
   <div class="header__inner container">
-    <button class="icon-btn header__burger" id="menuBtn" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
-
-    <nav class="nav nav--left" aria-label="Main">
-      <a href="#shop">Shop</a>
-      <a href="#categories">Categories</a>
-      <a href="#shipping">Shipping</a>
-    </nav>
+    <div class="header__left">
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
+      <nav class="nav nav--left" aria-label="Main">
+        <a href="#girls">Girls</a>
+        <a href="#guys">Guys</a>
+        <a href="#shop">Shop All</a>
+      </nav>
+    </div>
 
     <a href="#top" class="logo" aria-label="Eliana's Corner home">
       <span class="logo__script">Eliana's Corner</span>
@@ -83,21 +84,11 @@
     </div>
   </div>
 
-  <!-- mobile nav -->
-  <div class="mobile-nav" id="mobileNav">
-    <a href="#shop">Shop All</a>
-    <a href="#categories">Categories</a>
-    <a href="#shipping">Shipping &amp; Delivery</a>
-    <a href="#how">How to Order</a>
-    <a href="#size-guide">Size Guide</a>
-    <a href="#contact">Contact Us</a>
-  </div>
-
   <!-- search bar -->
   <div class="searchbar" id="searchbar">
     <div class="container searchbar__inner">
       <svg class="ico"><use href="#i-search"/></svg>
-      <input type="search" id="searchInput" placeholder="Search dresses, heels, bags…" autocomplete="off" />
+      <input type="search" id="searchInput" aria-label="Search products" placeholder="Search hoodies, jeans, sneakers…" autocomplete="off" />
       <button class="icon-btn" id="searchClose" aria-label="Close search"><svg><use href="#i-close"/></svg></button>
     </div>
   </div>
@@ -105,7 +96,7 @@
 
 <main>
   <!-- ===== Hero ===== -->
-  <section class="hero">
+  <section class="hero home-only">
     <div class="hero__sparkles" aria-hidden="true">
       <svg style="--x:8%;--y:18%;--s:22px"><use href="#i-sparkle"/></svg>
       <svg style="--x:46%;--y:10%;--s:14px"><use href="#i-sparkle"/></svg>
@@ -118,9 +109,10 @@
         <p class="eyebrow">New season • Trendy • Affordable</p>
         <h1 class="hero__title">Eliana's<br/>Corner</h1>
         <p class="hero__tag">Wear It. Love It. Order It.</p>
-        <p class="hero__lead">Your one-stop online fashion store for trendy, high-quality and affordable fashion — dresses, tops, shoes, bags &amp; accessories. Order locally in Ghana or from anywhere in the world.</p>
+        <p class="hero__lead">Trendy, affordable fashion for teens: hoodies, tees, jeans, dresses, sneakers and bags. Order in Ghana or from anywhere in the world.</p>
         <div class="hero__cta">
-          <a href="#shop" class="btn btn--primary"><svg class="ico"><use href="#i-bag"/></svg> Shop Now</a>
+          <a href="#girls" class="btn btn--primary">Shop Girls</a>
+          <a href="#guys" class="btn btn--primary">Shop Guys</a>
           <a href="#" class="btn btn--whatsapp" data-wa="Hello Eliana's Corner! I'd like to place an order."><svg class="ico"><use href="#i-whatsapp"/></svg> Order on WhatsApp</a>
         </div>
         <div class="hero__chips">
@@ -140,7 +132,7 @@
   </section>
 
   <!-- ===== Perks ===== -->
-  <section class="perks">
+  <section class="perks home-only">
     <div class="container perks__grid">
       <div class="perk"><span class="perk__ico"><svg><use href="#i-sparkle"/></svg></span><div><strong>Trendy Fashion</strong><small>New drops every week</small></div></div>
       <div class="perk"><span class="perk__ico"><svg><use href="#i-shield"/></svg></span><div><strong>Secure Payments</strong><small>MoMo, card, PayPal, bank</small></div></div>
@@ -149,31 +141,23 @@
     </div>
   </section>
 
-  <!-- ===== Categories ===== -->
-  <section class="section" id="categories">
+  <!-- ===== Girls / Guys and popular types ===== -->
+  <section class="section home-only" id="categories">
     <div class="container">
-      <div class="section__head">
-        <h2 class="title-script"><svg class="ico"><use href="#i-sparkle"/></svg> Shop by Category <svg class="ico"><use href="#i-sparkle"/></svg></h2>
-      </div>
+      <div class="dept-panels" id="deptPanels"></div>
       <div class="cat-grid" id="catGrid"></div>
     </div>
   </section>
 
-  <!-- ===== Shop ===== -->
-  <section class="section section--tint" id="shop">
+  <!-- ===== Shop: "New In" on the home page, otherwise the chosen section ===== -->
+  <section class="section section--tint shop" id="shop">
     <div class="container">
-      <div class="section__head">
-        <h2 class="title-script"><svg class="ico"><use href="#i-sparkle"/></svg> New Arrivals <svg class="ico"><use href="#i-sparkle"/></svg></h2>
-        <p class="section__sub">Tap any item to choose your size &amp; colour, then add it to your bag.</p>
-      </div>
-
-      <div class="toolbar">
-        <div class="chips" id="filterChips"></div>
-        <div class="toolbar__right">
-          <div class="field-inline">
-            <svg class="ico"><use href="#i-search"/></svg>
-            <input type="search" id="shopSearch" placeholder="Search products" />
-          </div>
+      <p class="crumbs browse-only" id="crumbs"></p>
+      <div class="shop__head">
+        <h2 class="title-script" id="shopTitle">New In</h2>
+        <a class="home-only shop__all" href="#shop">View all</a>
+        <div class="browse-only shop__tools">
+          <span id="shopCount"></span>
           <select id="sortSelect" aria-label="Sort products">
             <option value="featured">Featured</option>
             <option value="new">Newest</option>
@@ -183,9 +167,10 @@
           </select>
         </div>
       </div>
-
-      <div class="product-grid" id="productGrid"></div>
-      <p class="empty" id="emptyState" hidden>No items match your search. Try another word, or <a href="#" data-wa="Hi! I'm looking for an item I can't find on the website.">ask us on WhatsApp</a> — we can source it for you.</p>
+      <nav class="chips" id="catLinks" aria-label="Categories"></nav>
+      <nav class="chips chips--sub" id="typeLinks" aria-label="Styles"></nav>
+      <div id="products"></div>
+      <p class="empty" id="emptyState" hidden>No items match your search. Try another word, or <a href="#" data-wa="Hi! I'm looking for an item I can't find on the website.">ask us on WhatsApp</a>.</p>
     </div>
   </section>
 
@@ -235,7 +220,7 @@
         <li><span class="steps__n">1</span><strong>Pick your items</strong><p>Browse, choose your size &amp; colour and add to your bag.</p></li>
         <li><span class="steps__n">2</span><strong>Checkout</strong><p>Enter your delivery details — Ghana or international.</p></li>
         <li><span class="steps__n">3</span><strong>Send on WhatsApp</strong><p>Your order is sent straight to us on WhatsApp. We confirm availability &amp; total.</p></li>
-        <li><span class="steps__n">4</span><strong>Pay &amp; receive</strong><p>Pay with MoMo, bank, card or PayPal. We ship and send you tracking.</p></li>
+        <li><span class="steps__n">4</span><strong>Pay &amp; receive</strong><p>Pay with MoMo, bank, card or PayPal. Under 18? Check with a parent or guardian first.</p></li>
       </ol>
       <div class="pay-row" id="payRow"></div>
     </div>
@@ -251,30 +236,45 @@
       <div class="size-wrap">
         <div class="table-scroll">
           <table class="size-table">
-            <caption>Clothing</caption>
-            <thead><tr><th>Size</th><th>UK</th><th>US</th><th>Bust</th><th>Waist</th><th>Hips</th></tr></thead>
+            <caption>Girls</caption>
+            <thead><tr><th>Size</th><th>UK</th><th>Bust</th><th>Waist</th><th>Hips</th></tr></thead>
             <tbody>
-              <tr><td>XS</td><td>6</td><td>2</td><td>31–32</td><td>24–25</td><td>34–35</td></tr>
-              <tr><td>S</td><td>8</td><td>4</td><td>33–34</td><td>26–27</td><td>36–37</td></tr>
-              <tr><td>M</td><td>10–12</td><td>6–8</td><td>35–37</td><td>28–30</td><td>38–40</td></tr>
-              <tr><td>L</td><td>14</td><td>10</td><td>38–40</td><td>31–33</td><td>41–43</td></tr>
-              <tr><td>XL</td><td>16</td><td>12</td><td>41–43</td><td>34–36</td><td>44–46</td></tr>
-              <tr><td>XXL</td><td>18</td><td>14</td><td>44–46</td><td>37–39</td><td>47–49</td></tr>
+              <tr><td>XS</td><td>6</td><td>31–32</td><td>24–25</td><td>34–35</td></tr>
+              <tr><td>S</td><td>8</td><td>33–34</td><td>26–27</td><td>36–37</td></tr>
+              <tr><td>M</td><td>10–12</td><td>35–37</td><td>28–30</td><td>38–40</td></tr>
+              <tr><td>L</td><td>14</td><td>38–40</td><td>31–33</td><td>41–43</td></tr>
+              <tr><td>XL</td><td>16</td><td>41–43</td><td>34–36</td><td>44–46</td></tr>
+              <tr><td>XXL</td><td>18</td><td>44–46</td><td>37–39</td><td>47–49</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table class="size-table">
+            <caption>Guys</caption>
+            <thead><tr><th>Size</th><th>Chest</th><th>Waist</th></tr></thead>
+            <tbody>
+              <tr><td>XS</td><td>32–34</td><td>26–28</td></tr>
+              <tr><td>S</td><td>35–37</td><td>29–31</td></tr>
+              <tr><td>M</td><td>38–40</td><td>32–33</td></tr>
+              <tr><td>L</td><td>40–42</td><td>34–35</td></tr>
+              <tr><td>XL</td><td>42–44</td><td>36–38</td></tr>
             </tbody>
           </table>
         </div>
         <div class="table-scroll">
           <table class="size-table">
             <caption>Shoes</caption>
-            <thead><tr><th>EU</th><th>UK</th><th>US</th><th>Foot (cm)</th></tr></thead>
+            <thead><tr><th>EU</th><th>UK</th><th>Foot (cm)</th></tr></thead>
             <tbody>
-              <tr><td>36</td><td>3</td><td>5.5</td><td>23</td></tr>
-              <tr><td>37</td><td>4</td><td>6.5</td><td>23.7</td></tr>
-              <tr><td>38</td><td>5</td><td>7.5</td><td>24.4</td></tr>
-              <tr><td>39</td><td>6</td><td>8.5</td><td>25</td></tr>
-              <tr><td>40</td><td>6.5</td><td>9</td><td>25.7</td></tr>
-              <tr><td>41</td><td>7.5</td><td>10</td><td>26.4</td></tr>
-              <tr><td>42</td><td>8</td><td>10.5</td><td>27</td></tr>
+              <tr><td>36</td><td>3</td><td>23</td></tr>
+              <tr><td>37</td><td>4</td><td>23.7</td></tr>
+              <tr><td>38</td><td>5</td><td>24.4</td></tr>
+              <tr><td>39</td><td>6</td><td>25</td></tr>
+              <tr><td>40</td><td>6.5</td><td>25.7</td></tr>
+              <tr><td>41</td><td>7.5</td><td>26.4</td></tr>
+              <tr><td>42</td><td>8</td><td>27</td></tr>
+              <tr><td>43</td><td>9</td><td>27.5</td></tr>
+              <tr><td>44</td><td>10</td><td>28</td></tr>
             </tbody>
           </table>
         </div>
@@ -344,7 +344,7 @@
     <div>
       <div class="footer__logo script">Eliana's Corner</div>
       <p class="footer__tag">Wear It. Love It. Order It.</p>
-      <p>Trendy, high-quality and affordable fashion — delivered across Ghana and around the world.</p>
+      <p>Trendy, affordable teen fashion, delivered across Ghana and around the world.</p>
       <div class="socials socials--light" data-socials></div>
     </div>
     <div>
@@ -385,6 +385,20 @@
 <!-- ===== Overlay ===== -->
 <div class="overlay" id="overlay" hidden></div>
 
+<!-- ===== Menu ===== -->
+<aside class="drawer drawer--left menu" id="menuDrawer" aria-label="Menu" aria-hidden="true">
+  <div class="drawer__head"><div class="menu__tabs" id="menuTabs"></div><button class="icon-btn" data-close aria-label="Close menu"><svg><use href="#i-close"/></svg></button></div>
+  <div class="drawer__body">
+    <ul class="menu__list" id="menuList"></ul>
+    <ul class="menu__more">
+      <li><a href="#how">How to Order</a></li>
+      <li><a href="#shipping">Shipping &amp; Delivery</a></li>
+      <li><a href="#size-guide">Size Guide</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </div>
+</aside>
+
 <!-- ===== Cart drawer ===== -->
 <aside class="drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
   <div class="drawer__head">
@@ -394,7 +408,7 @@
   <div class="drawer__body" id="cartItems"></div>
   <div class="drawer__foot" id="cartFoot">
     <div class="row"><span>Subtotal</span><strong id="cartSubtotal"></strong></div>
-    <p class="muted small">Delivery calculated at checkout.</p>
+    <p class="muted small">Delivery is added at checkout. <span class="js-free"></span>.</p>
     <button class="btn btn--primary btn--block" id="checkoutBtn">Checkout</button>
     <button class="btn btn--ghost btn--block" data-close>Continue Shopping</button>
   </div>
@@ -434,8 +448,9 @@
         <label class="span2">Email (optional)<input name="email" type="email" autocomplete="email" /></label>
         <label>Delivery zone*<select name="zone" id="zoneSelect" required></select></label>
         <label id="countryField" hidden>Country*<input name="country" autocomplete="country-name" /></label>
-        <label id="regionField">City / Town*<input name="city" required autocomplete="address-level2" /></label>
-        <label class="span2">Address / Landmark / Digital address*<textarea name="address" rows="2" required autocomplete="street-address"></textarea></label>
+        <label id="regionField"><span id="cityLabel">Town &amp; region*</span><input name="city" required autocomplete="address-level2" /></label>
+        <label class="span2" id="gpsField">GhanaPost GPS address (optional)<input name="gps" placeholder="e.g. GA-123-4567" /></label>
+        <label class="span2"><span id="addressLabel">Address / landmark*</span><textarea name="address" rows="2" required autocomplete="street-address"></textarea></label>
         <label class="span2">Payment method*<select name="payment" id="paymentSelect" required></select></label>
         <label class="span2">Notes (optional)<textarea name="notes" rows="2" placeholder="Delivery time, gift wrap, special requests…"></textarea></label>
       </div>
