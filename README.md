@@ -8,7 +8,7 @@ store's **WhatsApp** (or by email). No server or database needed.
 | File | What to edit |
 |---|---|
 | `js/config.js` | WhatsApp number, phone, email, location, social media links, delivery fees, currency rates, payment methods |
-| `js/products.js` | Products: name, section (girls / guys), type, price (GH₵), sizes, colours, description, photo |
+| `js/products.js` | Products: name, section (women / men / kids), type, price (GH₵), sizes, colours, description, photo |
 | `images/` | Put product photos here, then set `image: "images/your-photo.jpg"` on the product |
 | `assets/flyer.webp` | Hero photo (from the flyer) |
 

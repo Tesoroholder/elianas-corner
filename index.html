@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eliana's Corner — Wear It. Love It. Order It.</title>
-  <meta name="description" content="Eliana's Corner — trendy, high-quality and affordable teen fashion. Hoodies, tees, jeans, dresses, sneakers and bags for teen girls and guys. Order in Ghana or internationally." />
+  <meta name="description" content="Eliana's Corner — trendy, high-quality and affordable fashion. Dresses, shirts, pants, shoes and bags for women, men and kids. Order in Ghana or internationally." />
   <meta name="theme-color" content="#8b1a4a" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -55,9 +55,9 @@
     <div class="header__left">
       <button class="icon-btn" id="menuBtn" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
       <nav class="nav nav--left" aria-label="Main">
-        <a href="#girls">Girls</a>
-        <a href="#guys">Guys</a>
-        <a href="#shop">Shop All</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#kids">Kids</a>
       </nav>
     </div>
 
@@ -88,7 +88,7 @@
   <div class="searchbar" id="searchbar">
     <div class="container searchbar__inner">
       <svg class="ico"><use href="#i-search"/></svg>
-      <input type="search" id="searchInput" aria-label="Search products" placeholder="Search hoodies, jeans, sneakers…" autocomplete="off" />
+      <input type="search" id="searchInput" aria-label="Search products" placeholder="Search dresses, shirts, shoes…" autocomplete="off" />
       <button class="icon-btn" id="searchClose" aria-label="Close search"><svg><use href="#i-close"/></svg></button>
     </div>
   </div>
@@ -109,10 +109,9 @@
         <p class="eyebrow">New season • Trendy • Affordable</p>
         <h1 class="hero__title">Eliana's<br/>Corner</h1>
         <p class="hero__tag">Wear It. Love It. Order It.</p>
-        <p class="hero__lead">Trendy, affordable fashion for teens: hoodies, tees, jeans, dresses, sneakers and bags. Order in Ghana or from anywhere in the world.</p>
+        <p class="hero__lead">Trendy, affordable fashion for women, men and kids: dresses, shirts, pants, shoes and bags. Order in Ghana or from anywhere in the world.</p>
         <div class="hero__cta">
-          <a href="#girls" class="btn btn--primary">Shop Girls</a>
-          <a href="#guys" class="btn btn--primary">Shop Guys</a>
+          <a href="#shop" class="btn btn--primary"><svg class="ico"><use href="#i-bag"/></svg> Shop Now</a>
           <a href="#" class="btn btn--whatsapp" data-wa="Hello Eliana's Corner! I'd like to place an order."><svg class="ico"><use href="#i-whatsapp"/></svg> Order on WhatsApp</a>
         </div>
         <div class="hero__chips">
@@ -141,7 +140,7 @@
     </div>
   </section>
 
-  <!-- ===== Girls / Guys and popular types ===== -->
+  <!-- ===== Women / Men / Kids and popular types ===== -->
   <section class="section home-only" id="categories">
     <div class="container">
       <div class="dept-panels" id="deptPanels"></div>
@@ -220,7 +219,7 @@
         <li><span class="steps__n">1</span><strong>Pick your items</strong><p>Browse, choose your size &amp; colour and add to your bag.</p></li>
         <li><span class="steps__n">2</span><strong>Checkout</strong><p>Enter your delivery details — Ghana or international.</p></li>
         <li><span class="steps__n">3</span><strong>Send on WhatsApp</strong><p>Your order is sent straight to us on WhatsApp. We confirm availability &amp; total.</p></li>
-        <li><span class="steps__n">4</span><strong>Pay &amp; receive</strong><p>Pay with MoMo, bank, card or PayPal. Under 18? Check with a parent or guardian first.</p></li>
+        <li><span class="steps__n">4</span><strong>Pay &amp; receive</strong><p>Pay with MoMo, bank, card or PayPal. We ship and send you tracking.</p></li>
       </ol>
       <div class="pay-row" id="payRow"></div>
     </div>
@@ -231,17 +230,17 @@
     <div class="container">
       <div class="section__head">
         <h2 class="title-script">Size Guide</h2>
-        <p class="section__sub">Measurements in inches. Between sizes? Size up, or message us for help.</p>
+        <p class="section__sub">Body measurements in inches, foot length and height in cm. Between sizes? Size up, or message us for help.</p>
       </div>
       <div class="size-wrap">
         <div class="table-scroll">
           <table class="size-table">
-            <caption>Girls</caption>
+            <caption>Women</caption>
             <thead><tr><th>Size</th><th>UK</th><th>Bust</th><th>Waist</th><th>Hips</th></tr></thead>
             <tbody>
               <tr><td>XS</td><td>6</td><td>31–32</td><td>24–25</td><td>34–35</td></tr>
-              <tr><td>S</td><td>8</td><td>33–34</td><td>26–27</td><td>36–37</td></tr>
-              <tr><td>M</td><td>10–12</td><td>35–37</td><td>28–30</td><td>38–40</td></tr>
+              <tr><td>S</td><td>8–10</td><td>33–34</td><td>26–27</td><td>36–37</td></tr>
+              <tr><td>M</td><td>12</td><td>35–37</td><td>28–30</td><td>38–40</td></tr>
               <tr><td>L</td><td>14</td><td>38–40</td><td>31–33</td><td>41–43</td></tr>
               <tr><td>XL</td><td>16</td><td>41–43</td><td>34–36</td><td>44–46</td></tr>
               <tr><td>XXL</td><td>18</td><td>44–46</td><td>37–39</td><td>47–49</td></tr>
@@ -250,14 +249,27 @@
         </div>
         <div class="table-scroll">
           <table class="size-table">
-            <caption>Guys</caption>
+            <caption>Men</caption>
             <thead><tr><th>Size</th><th>Chest</th><th>Waist</th></tr></thead>
             <tbody>
-              <tr><td>XS</td><td>32–34</td><td>26–28</td></tr>
-              <tr><td>S</td><td>35–37</td><td>29–31</td></tr>
+              <tr><td>S</td><td>36–38</td><td>30–31</td></tr>
               <tr><td>M</td><td>38–40</td><td>32–33</td></tr>
               <tr><td>L</td><td>40–42</td><td>34–35</td></tr>
-              <tr><td>XL</td><td>42–44</td><td>36–38</td></tr>
+              <tr><td>XL</td><td>42–44</td><td>36–37</td></tr>
+              <tr><td>XXL</td><td>44–46</td><td>38–40</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table class="size-table">
+            <caption>Kids</caption>
+            <thead><tr><th>Age</th><th>Height (cm)</th></tr></thead>
+            <tbody>
+              <tr><td>2–3Y</td><td>92–98</td></tr>
+              <tr><td>4–5Y</td><td>104–110</td></tr>
+              <tr><td>6–7Y</td><td>116–122</td></tr>
+              <tr><td>8–9Y</td><td>128–134</td></tr>
+              <tr><td>10–11Y</td><td>140–146</td></tr>
             </tbody>
           </table>
         </div>
@@ -267,14 +279,15 @@
             <thead><tr><th>EU</th><th>UK</th><th>Foot (cm)</th></tr></thead>
             <tbody>
               <tr><td>36</td><td>3</td><td>23</td></tr>
-              <tr><td>37</td><td>4</td><td>23.7</td></tr>
-              <tr><td>38</td><td>5</td><td>24.4</td></tr>
+              <tr><td>37</td><td>4</td><td>23.5</td></tr>
+              <tr><td>38</td><td>5</td><td>24.5</td></tr>
               <tr><td>39</td><td>6</td><td>25</td></tr>
-              <tr><td>40</td><td>6.5</td><td>25.7</td></tr>
-              <tr><td>41</td><td>7.5</td><td>26.4</td></tr>
-              <tr><td>42</td><td>8</td><td>27</td></tr>
+              <tr><td>40</td><td>6.5</td><td>25.5</td></tr>
+              <tr><td>41</td><td>7</td><td>26</td></tr>
+              <tr><td>42</td><td>8</td><td>26.5</td></tr>
               <tr><td>43</td><td>9</td><td>27.5</td></tr>
               <tr><td>44</td><td>10</td><td>28</td></tr>
+              <tr><td>45</td><td>10.5</td><td>29</td></tr>
             </tbody>
           </table>
         </div>
@@ -344,7 +357,7 @@
     <div>
       <div class="footer__logo script">Eliana's Corner</div>
       <p class="footer__tag">Wear It. Love It. Order It.</p>
-      <p>Trendy, affordable teen fashion, delivered across Ghana and around the world.</p>
+      <p>Trendy, affordable fashion, delivered across Ghana and around the world.</p>
       <div class="socials socials--light" data-socials></div>
     </div>
     <div>
